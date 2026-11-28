@@ -1,0 +1,23 @@
+/* Harfiyen support site: the game's studio colours (src/game.html :root) */
+:root{--night:#0A1124;--stage:#111B37;--glass:#18244B;--edge:#2B3B72;--gold:#F6BC45;--gold-hi:#FFD978;--gold-lo:#D9901A;--gold-ink:#2A1800;
+  --text:#F1F3FF;--muted:#98A4D6;--good:#3CD39A;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(120% 60% at 50% 0%,#1B2A5C 0%,var(--night) 70%) fixed,var(--night);color:var(--text);
+  font:17px/1.6 "Rubik",-apple-system,system-ui,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 16px 60px}
+header{margin-bottom:28px}header .logo{margin-bottom:16px}
+.logo{display:flex;gap:4px}
+.logo span{width:40px;height:46px;border-radius:9px;display:grid;place-items:center;font:800 24px/1 "Bricolage Grotesque",system-ui,sans-serif;
+  background:var(--glass);border:2px solid var(--edge);color:var(--text)}
+.logo span.g{background:linear-gradient(var(--gold-hi),var(--gold) 55%,var(--gold-lo));border-color:var(--gold-lo);color:var(--gold-ink)}
+h1{margin:0;font:800 30px/1.1 "Bricolage Grotesque",system-ui,sans-serif}
+header p{margin:2px 0 0;color:var(--muted);font-weight:500}
+h2{font:800 21px/1.3 "Bricolage Grotesque",system-ui,sans-serif;margin:32px 0 8px;color:var(--gold-hi)}
+.card{background:var(--stage);border:1px solid var(--edge);border-radius:16px;padding:18px 20px;margin:12px 0}
+.card b{color:var(--text)}
+ul{padding-left:22px}.card ul{margin:0}li{margin:4px 0}
+a{color:var(--gold-hi);font-weight:600}
+nav{margin-top:36px;color:var(--muted);font-size:15px}nav a{margin-right:14px}
+small{color:var(--muted)}
+hr{border:0;border-top:1px solid var(--edge);margin:30px 0}
+@media (max-width:480px){.logo span{width:30px;height:36px;font-size:18px;border-radius:7px}h1{font-size:25px}}
